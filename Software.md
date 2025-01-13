@@ -1,4 +1,3 @@
-# Software
 ## Operating System
 ### Installing Ubuntu Server 22.04 on Raspberry Pi (Headless)
 1. Install **Raspberry Pi Imager** from [raspberrypi.com/software](https://www.raspberrypi.com/software/).
