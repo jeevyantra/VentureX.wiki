@@ -9,3 +9,36 @@
 <div align="center">
   <img src="https://github.com/jeevyantra/VentureX/blob/main/assets/images/raspberry_imager_setup.png" alt="">
 </div>
+
+### Update and Timing Issues
+- To update the package index and upgrade installed packages:
+```bash
+sudo apt update && sudo apt upgrade -y
+```
+
+- Verify system's current local time:
+```bash
+timedatectl status
+```
+
+If it's not correct, synchronize its system clock with ntp server:
+```bash
+sudo timedatectl set-ntp true
+```
+
+If it didn't work, you can update it manually:
+```bash
+sudo timedatectl set-time "YYYY-MM-DD HH:MM:SS"
+```
+
+Example:
+```bash
+sudo timedatectl set-time "2025-01-12 13:45:00"
+```
+
+### Other Useful Tools
+1. VS Code
+```bash
+wget https://github.com/coder/code-server/releases/download/v4.96.2/code-server_4.96.2_amd64.deb
+```
+
