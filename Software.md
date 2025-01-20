@@ -38,6 +38,13 @@ sudo timedatectl set-time "2025-01-12 13:45:00"
 
 ## Other Useful Tools
 ### 1. VS Code
+Try installing Code using:
+```bash
+sudo snap install --classic code
+```
+
+If it didn't work, try the following.
+
 Download Code Server from https://github.com/coder/code-server. Under "Releases", select a server as per the architecture (e.g., arm64), copy its link and download it using:
 ```bash
 wget https://github.com/coder/code-server/releases/download/vxxxx/code-server_xxxx_xxxxx.deb
@@ -80,3 +87,9 @@ Check the config file *~/.config/code-server/config.yaml* for the checking/chang
 sudo nano ~/.config/code-server/config.yaml
 ```
 and run the server again.
+
+### 2. Git
+To install git, use the command:
+```bash
+sudo apt install git
+```
